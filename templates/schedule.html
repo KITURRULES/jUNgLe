@@ -1,0 +1,60 @@
+{% extends 'starter-page.html' %}
+{% load static %}
+
+{% block content %}
+
+    <br><br><br><br>
+                <form method="post">
+                    {% csrf_token %}
+                    <h1 class="text-center">SCHEDULE A MEETING WITH OUR PROFESSIONALS</h1>
+                  <div class="row gy-4 p-5 rounded-5 border-danger">
+
+                    <div class="col-6">
+                      <input type="text" name="fname" class="form-control" placeholder="First Name" required="">
+                    </div>
+
+
+                        <div class="col-6">
+                      <input type="text" name="lname" class="form-control" placeholder="Last Name" required="">
+                    </div>
+
+                    <div class="col-6 ">
+                      <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                    </div>
+                        <div class="col-6">
+                      <input type="tel" name="phone" class="form-control" placeholder="Phone Number" required="">
+
+                    </div>
+                        <div class="col-6">
+                      <input type="text" name="occupation" class="form-control" placeholder="Your Occupation" required="">
+                    </div>
+
+
+
+
+                    <div class="col-6">
+                      <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                    </div>
+
+{#                    <div class="col-12">#}
+{#                      <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>#}
+{#                    </div>#}
+
+                    <div class="col-12 text-center">
+                      <div class="loading">Loading</div>
+                      <div class="error-message"></div>
+                      <div class="sent-message">Your message has been sent. Thank you!</div>
+
+                      <button type="submit" class="  btn btn-submit btn-success">Submit Message</button>
+                    </div>
+
+                  </div>
+                </form>
+
+    <br><br><br>
+
+
+
+
+
+{% endblock %}
